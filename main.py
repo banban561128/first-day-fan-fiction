@@ -7,6 +7,7 @@ citations -- naming the hallucination failure mode it prevents.
 
 Running this module writes exactly that line to /output/entry.txt, after
 checking it is a single line of 1-140 characters (the competition gate).
+The line is 118 characters, leaving headroom under the 140-char cap.
 """
 
 import os
